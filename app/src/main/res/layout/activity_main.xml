@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.769" />
+
+    <TextView
+        android:id="@+id/tvLado1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="170dp"
+        android:text="@string/Lado1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvLado2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="37dp"
+        android:layout_marginEnd="1dp"
+        android:text="@string/Lado2"
+        app:layout_constraintEnd_toStartOf="@+id/etLado1"
+        app:layout_constraintTop_toBottomOf="@+id/etLado1" />
+
+    <TextView
+        android:id="@+id/tvLado3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="2dp"
+        android:layout_marginBottom="7dp"
+        android:text="@string/Lado3"
+        app:layout_constraintBottom_toBottomOf="@+id/etLado3"
+        app:layout_constraintEnd_toStartOf="@+id/etLado2" />
+
+    <EditText
+        android:id="@+id/etLado1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:ems="10"
+        android:hint="Escribir lado 1"
+        android:inputType="number"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tvLado1"
+        app:layout_constraintStart_toEndOf="@+id/tvLado1" />
+
+    <EditText
+        android:id="@+id/etLado2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:layout_marginBottom="4dp"
+        android:ems="10"
+        android:hint="Escribir lado 2"
+        android:inputType="number"
+        app:layout_constraintBottom_toTopOf="@+id/etLado3"
+        app:layout_constraintStart_toEndOf="@+id/tvLado2" />
+
+    <EditText
+        android:id="@+id/etLado3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:ems="10"
+        android:hint="Escribir lado 3"
+        android:inputType="number"
+        app:layout_constraintStart_toEndOf="@+id/tvLado3"
+        app:layout_constraintTop_toBottomOf="@+id/tvLado2" />
+
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="35dp"
+        android:text="@string/tipoTriangulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etLado3" />
+
+    <Button
+        android:id="@+id/btnVerificar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="41dp"
+        android:text="@string/verifica"
+        app:layout_constraintStart_toEndOf="@+id/tvResultado"
+        app:layout_constraintTop_toBottomOf="@+id/tvResultado" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

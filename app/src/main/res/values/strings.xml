@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Practica2_00000233231</string>
+
+    <string name="Lado1">Lado1:</string>
+    <string name="Lado2">Lado2:</string>
+    <string name="Lado3">Lado3:</string>
+    <string name="tipoTriangulo">Triangulo es:</string>
+    <string name="verifica">verificar:</string>
+</resources>
